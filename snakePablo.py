@@ -6,7 +6,7 @@ Instalación:
     pip install pygame
 
 Ejecución:
-    python snake.py
+    python snakePablo.py
 
 Controles: flechas del teclado. ESC o cerrar ventana para salir.
 """
